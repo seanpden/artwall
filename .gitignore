@@ -1,3 +1,7 @@
+# test directories
+test_inputs/
+src/tests/outputs/
+
 # Python-generated files
 __pycache__/
 *.py[oc]
