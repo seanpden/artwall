@@ -2,6 +2,9 @@
 test_inputs/
 src/tests/outputs/
 
+# scratch files
+ignore.*
+
 # Python-generated files
 __pycache__/
 *.py[oc]
